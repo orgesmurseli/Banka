@@ -6,11 +6,15 @@
     <title>Document</title>
   </head>
   <body>
-    <header></header>
+    <header>
+      <div>
+        <a href=""></a>
+      </div>
+    </header>
     <nav></nav>
     <main>
       <h1>Regjistroni llogarinë tuaj</h1>
-      <p>Mirë se vini në OB Bank, ndiqni hapat për krijimin e llogarisë</p>
+      <p>Mirë se vini në OB Bank, ndiqni hapat për krijimin e llogarisë.</p>
       <form>
         <fieldset>
           <legend>Të dhënat</legend>
@@ -27,15 +31,19 @@
             id="nrPersonal"
             required
             placeholder="XXXXXXXXXX"
+            minlength="10"
+            maxlength="10"
           />
           <br /><br />
-          <label for="telefon">Telefon: </label>
+          <label for="telefon">Numri i telefonit: </label>
           <input
             type="tel"
             name="telefon"
             id="telefon"
             required
             placeholder="+383 XXX XXX XXX"
+            minlength="12"
+            maxlength="12"
           />
 
           <br /><br />
