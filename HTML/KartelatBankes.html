@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header></header>
+    <nav></nav>
+    <main>
+      <section>
+        <div>
+          <!-- per kartelen-->
+        </div>
+      </section>
+      <section class="seksioni-perfitimeve">
+        <h2>Perfitimet e kartelave</h2>
+        <div class="kartat-perfitimeve">
+          <article class="karta">
+            <h3>Pagesa ndërkombëtare</h3>
+            <p>
+              Përmes kartelave OB ju mund të bëni pagesa në tërë botën me POS
+              terminale apo pagesa online.
+            </p>
+          </article>
+          <article class="karta">
+            <h3>Pagesa me këste</h3>
+            <p>
+              Kartelat OB ju mundësojnë pagesa të ndara deri në 48 këste me 0%
+              interes.
+            </p>
+          </article>
+          <article class="karta">
+            <h3>Bonuse</h3>
+            <p>
+              Përdorime të shpeshta të kartelës OB nga klientët mundëson hyrje
+              në lojëra shpërblyese, përfitim zbritje në partnerët e bankës e
+              shumë përfitime tjera
+            </p>
+          </article>
+        </div>
+      </section>
+      <section>
+        <header>
+          <h2>Apliko për kartelë</h2>
+        </header>
+        <form action="">
+          <fieldset>
+            <label for="llojikarteles">Zgjidhni llojin e kartelës:</label>
+            <select name="llojikarteles" id="llojikarteles">
+              <option value="" selected disabled>Lloji kartelës</option>
+              <option value="kreditkartele">Kredit Kartelë</option>
+              <option value="debitkartele">Debit Kartelë</option>
+            </select>
+            <br /><br />
+            <label for="emri">Emri: </label>
+            <input type="text" name="emri" id="emri" required />
+            <label for="mbiemri">Mbiemri: </label>
+            <input type="text" name="mbiemri" id="mbiemri" required />
+            <br /><br />
+            <label for="limitimujor">Limiti mujor: </label>
+            <input type="number" name="limitimujor" id="limitimujor" required />
+            <br /><br />
+            <label for="adresa">Adresa e faturimit: </label>
+            <input type="text" name="adresa" id="adresa" required />
+            <br /><br />
+            <label for="dega">Dega ku dëshironi të merrni kartelën:</label>
+            <select name="dega" id="dega" required>
+              <option value="" selected disabled>Dega:</option>
+              <option value="degagjilan">Dega Gjilan</option>
+              <option value="degaprishtine">Dega Prishtinë</option>
+              <option value="degaprizren">Dega Prizren</option>
+              <option value="degaferizaj">Dega Ferizaj</option>
+              <option value="degapeje">Dega Pejë</option>
+              <option value="degagjakove">Dega Gjakovë</option>
+              <option value="degamitrovice">Dega Mitrovicë</option>
+            </select>
+            <br /><br />
+            <label for="punesim">A jeni te punesuar: </label>
+            <select name="punesim" id="punesim" required>
+              <option value="" selected disabled></option>
+              <option value="po">Po</option>
+              <option value="jo">Jo</option>
+              <option value="student">Jo (student)</option>
+            </select>
+            <br /><br />
+            <input
+              type="checkbox"
+              name="termsofservice"
+              id="termsofservice"
+              required
+            />
+            <label for="termsofservice"
+              >Me këtë aplikim pranoj të gjitha kushtet e shërbimit.</label
+            >
+            <br /><br />
+            <input type="submit" name="apliko" id="apliko" value="Apliko" />
+          </fieldset>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
