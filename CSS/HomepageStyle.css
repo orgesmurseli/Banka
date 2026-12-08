@@ -58,8 +58,8 @@ a {
 }
 nav {
   background-color: white;
-  border-top: 1px solid #f0f2f4;
-  border-bottom: 1px solid #f0f2f4;
+  border-top: 1px solid #f1f5f9;
+  border-bottom: 1px solid #f1f5f9;
   padding: 20px;
   max-width: 100%;
   width: 100%;
@@ -79,4 +79,47 @@ main {
   max-width: 1300px;
   width: 90%;
   margin: 0 auto;
+}
+.seksioni_kryesor {
+  height: 600px;
+  margin-top: 25px;
+  border-radius: 12px;
+  background: #274c77;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+.seksioni_kryesor_foto {
+  position: absolute;
+  inset: 0;
+  background: url("https://www.experian.com/blogs/ask-experian/wp-content/uploads/what-is-a-stock-broker.jpg.webp")
+    center 50% / cover no-repeat;
+}
+.seksioni_kryesor_gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #0e2338e8 0%,
+    #13314dc9 50%,
+    #13314d1f 100%
+  );
+}
+.seksioni_kryesor_shkrim {
+  position: relative;
+  width: 660px;
+  padding: 60px 0 60px 50px;
+  color: white;
+}
+.seksioni_kryesor h1 {
+  margin: 25px 0 20px;
+  font-size: 70px;
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+}
+.seksioni_kryesor em {
+  color: #b9d3e8;
+  font-style: normal;
 }
