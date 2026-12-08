@@ -123,3 +123,20 @@ main {
   color: #b9d3e8;
   font-style: normal;
 }
+.sherbimet {
+  padding: 10px 0 110px;
+  border-top: 2px solid #f1f5f9;
+  margin-top: 70px;
+}
+.sherbimet_flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 35px;
+  margin-bottom: 42px;
+}
+.sherbimet_flex h2 {
+  margin: 14px 0 0;
+  font-size: 50px;
+  line-height: 1.05;
+}
