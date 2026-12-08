@@ -3,46 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Login</title>
+    <link rel="stylesheet" href="../CSS/login.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
         <div>
             <div>
-                <img src="../img/bank_logo_blue_metalic.png" width="225px">
+                <img src="../img/bank_logo_finalja_transparent.png" width="225px">
             </div>
         </div>
     </header>
     <main>
         <h2>Autentifikimi</h2>
         <p>Mirë se vini në OB Bank, kyçuni në llogarinë tuaj!</p>
-        <forms>
+        <form>
             <fieldset>
                 <legend>Login </legend>
                 <label for="name">Numri Personal: </label>
                 <input type="text" id="name" name="name" placeholder="XXXXXXXXX" minlength="10" maxlength="10" required>
-                <br>
-                <br>
                 <label for="password">Fjalëkalimi: </label>
                 <input type="password" id="password" name="password" minlength="8" placeholder="••••••••••" required>
-                <br>
-                <br>
                 <h5>Keni harruar fjalëkalimin?</h5>
-                <button type="submit">Kyçu</button>
-                <br><br>
+                <button class="button_kycu" type="submit">Kyçu</button>
+                <button class="button_regjistrohu">Regjistrohu</button>
                 <section>
                     <article>
-                        <footer>
+                        <aside>
                            <h4>Ndihma për kyçje: </h4>
-                             <p>Për tu kyçur në bankën tonë ju duhet të shënoni numrin tuaj personal i cili gjendet prapa letërnjoftimit tuaj (kartelës identifikuese), dhe fjalëkalimin personal të cilin e keni vendosur kur jeni kyçur herën e parë, ju lejohen deri në 3 mundësi të gabuara para se të ju bllokohet kyçja për 5 minuta. </p>
-                        </footer>
+                             <p>Për tu kyçur në bankën tonë ju duhet të shënoni numrin tuaj personal i cili gjendet prapa letërnjoftimit tuaj (kartelës identifikuese), dhe fjalëkalimin personal të cilin e keni vendosur kur jeni kyçur herën e parë, ju lejohen deri në 3 mundësi të gabuara para se të ju bllokohet mundësia e kyçjes për 5 minuta. </p>
+                        </aside>
                     </article>
                 </section>
                
 
 
             </fieldset>
-        </forms>
+        </form>
 
     </main>
     <footer>

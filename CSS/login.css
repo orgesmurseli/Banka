@@ -1,0 +1,180 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+body {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #274c77;
+    background-color: #F1F5F9;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: white;
+    padding: 10px 32px;
+    border-bottom: 1px solid #DCE3ED;
+}
+
+header img {
+    display: block;
+    max-width: 100%;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+main > p {
+    color: #55656F;
+    margin-bottom: 24px;
+}
+
+fieldset {
+    background-color: white;
+    border: 1px solid #DCE3ED;
+    border-top: 4px solid #B9D3E8;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #E6E6E6;
+    padding: 32px;
+}
+
+legend {
+    font-weight: 600;
+    color: #274c77;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 16px;
+    margin-bottom: 6px;
+}
+#name, #password {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #F1F5F9;
+    border: 2px solid #DCE3ED;
+    border-radius: 8px;
+}
+
+input::placeholder {
+    color: #9AA8B1;
+}
+
+
+input:focus {
+    background-color: white;
+    border-color: #274c77;
+    outline: 3px solid #BCD4EA;
+}
+
+h5 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #274c77;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+h5:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.button_kycu {
+    display: block;
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    background-color: #274c77;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.button_regjistrohu{
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #274c77;
+    background-color: white;
+    border: 2px solid #274c77;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.button_regjistrohu:hover {
+    background-color: #B9D3E8;
+}
+
+button:active {
+    background-color: #7F959A;
+}
+
+aside {
+    background-color: #EAF1F8;
+    border-left: 4px solid #7F959A;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 24px;
+}
+
+aside h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+aside p {
+    font-size: 14px;
+    color: #55656F;
+}
+
+footer {
+    background-color: #274c77;
+    color: #CFE7EA;
+    text-align: center;
+    font-size: 14px;
+    padding: 24px 16px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+address {
+    font-style: normal;
+    line-height: 1.8;
+}
+
+@media (min-width: 768px) {
+    main {
+        padding: 56px 0;
+    }
+
+    fieldset {
+        padding: 32px;
+    }
+}
