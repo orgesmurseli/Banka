@@ -22,10 +22,10 @@ a {
 .logo_flex {
   display: flex;
   align-items: center;
-  flex: 0 0 175px;
+  flex: 0 0 250px;
 }
 .logo {
-  width: 175px;
+  width: 250px;
 }
 .header_infot {
   display: flex;
@@ -93,8 +93,7 @@ main {
 .seksioni_kryesor_foto {
   position: absolute;
   inset: 0;
-  background: url("https://www.experian.com/blogs/ask-experian/wp-content/uploads/what-is-a-stock-broker.jpg.webp")
-    center 50% / cover no-repeat;
+  background: url("../img/ballina.png") center 50% / cover no-repeat;
 }
 .seksioni_kryesor_gradient {
   position: absolute;
@@ -139,7 +138,8 @@ main {
 .sherbimet h2 {
   margin: 14px 0 0;
   font-size: 40px;
-  line-height: 1.05;
+  letter-spacing: -0.01em;
+  font-weight: 550;
 }
 .sherbimet_kartat {
   min-height: 280px;
@@ -149,15 +149,24 @@ main {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  background: #bdd5ea;
+  background: linear-gradient(#c6dff6 0%, #bdd5ea 50%, #b1cce1 100%);
   border: 1px solid #edf0f3;
+
   border-radius: 10px;
 }
 .sherbimet_kartat h3 {
-  margin: 0 0 20px;
+  color: black;
+  margin: 0 0 15px;
   font-size: 20px;
   line-height: 1.2;
   letter-spacing: -0.03em;
+}
+.sherbimet_kartat p {
+  max-width: 300px;
+  margin: 0 0 7px;
+  color: black;
+  font-size: 14px;
+  line-height: 1.8;
 }
 .sherbimet_numri {
   color: black;
@@ -175,4 +184,11 @@ main {
   border-radius: 50%;
   background-color: white;
   font-size: 25px;
+  position: relative;
+}
+.sherbimet_kartat_img {
+  position: absolute;
+  object-fit: contain;
+  object-position: center;
+  width: 28px;
 }
