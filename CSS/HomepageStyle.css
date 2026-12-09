@@ -41,7 +41,7 @@ a {
   padding: 12px 12px;
   background-color: #274c77;
   color: white;
-  border-radius: 5px;
+  border-radius: 8px;
   font-weight: bold;
   font-size: 13px;
 }
@@ -51,7 +51,7 @@ a {
   padding: 12px 12px;
   background-color: white;
   color: #274c77;
-  border-radius: 5px;
+  border-radius: 8px;
   font-weight: bold;
   font-size: 13px;
   border: 2px solid #274c77;
@@ -191,4 +191,60 @@ main {
   object-fit: contain;
   object-position: center;
   width: 28px;
+}
+.lajmet {
+  min-height: 470px;
+  display: flex;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #274c77;
+}
+.lajmet_foto {
+  flex: 1 1 50%;
+  min-height: 470px;
+  background: url("../img/ballina.png") center/cover no-repeat;
+}
+.lajmet_permbajtja {
+  flex: 1 1 50%;
+  padding: 54px clamp(32px, 6vw, 76px) 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: white;
+}
+.lajmet_permbajtja h2 {
+  margin: 20px 0 15px;
+  font-size: 50px;
+  line-height: 1.05;
+}
+.lajmet_lart {
+  align-items: center;
+  gap: 9px;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  font-weight: 800;
+}
+.lajmet_lart_2 {
+  color: rgb(228, 228, 228);
+}
+.lajmet_katrori {
+  margin-top: 30px;
+  padding: 7px 10px;
+  border: 1px solid white;
+  border-radius: 3px;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  font-weight: 800;
+}
+.lajmet_permbajtja p {
+  max-width: 390px;
+  margin: 0 0 24px;
+  color: white;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.lajmet_permbajtja .buton_bardh {
+  min-height: 46px;
 }
