@@ -130,7 +130,7 @@ main {
 .sherbimet_flex {
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
+  align-items: stretch;
   gap: 35px;
   margin-bottom: 42px;
   margin-top: 30px;
