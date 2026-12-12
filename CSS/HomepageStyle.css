@@ -81,6 +81,9 @@ nav {
 .navigacioni_flex a {
   color: #274c77;
 }
+.navigacioni_flex a:hover {
+  color: #1d3a5c;
+}
 main {
   max-width: 1300px;
   width: 90%;

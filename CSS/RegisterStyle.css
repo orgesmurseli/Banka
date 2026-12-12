@@ -262,3 +262,21 @@ input:hover {
 .buton_kycu:hover {
   background-color: #1d3a5c;
 }
+aside {
+  background-color: #eaf1f8;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 24px;
+}
+aside h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 6px;
+  color: #274c77;
+}
+aside p {
+  font-size: 14px;
+  color: #55656f;
+  margin: 0;
+  line-height: 1.5;
+}
