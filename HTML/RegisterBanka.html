@@ -4,37 +4,36 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>RegisterBanka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../CSS/RegisterStyle.css" />
   </head>
   <body>
     <header>
-      <div>
-        <div>
+      <div class="header_flex">
+        <a class="logo_flex" href="Homepage.html">
           <img
-            src="../img/bank_logo_blue_metalic_transparent.png"
-            width="225px"
+            class="logo"
+            src="../img/bank_logo_finalja_transparent.png"
+            alt=""
           />
+        </a>
+        <div class="header_infot">
+          <p>Kontakti: +383(0)10 100 100</p>
         </div>
-        <p>Gjuha: SHQ</p>
-        <p>Kontakti: +383(0)10 100 100</p>
-        <select name="deget" id="deget">
-          <option value="Degët" selected disabled>Degët</option>
-          <option value="degagjilan" disabled>Dega Gjilan</option>
-          <option value="degaprishtine" disabled>Dega Prishtinë</option>
-          <option value="degaprizren" disabled>Dega Prizren</option>
-          <option value="degaferizaj" disabled>Dega Ferizaj</option>
-          <option value="degapeje" disabled>Dega Pejë</option>
-          <option value="degagjakove" disabled>Dega Gjakovë</option>
-          <option value="degamitrovice" disabled>Dega Mitrovicë</option>
-        </select>
       </div>
     </header>
     <nav></nav>
     <main>
-      <h1>Regjistroni llogarinë tuaj</h1>
+      <h2>Regjistroni llogarinë tuaj</h2>
       <p>Mirë se vini në OB Bank, ndiqni hapat për krijimin e llogarisë.</p>
       <form>
         <fieldset>
-          <legend>Të dhënat</legend>
+          <legend>TË DHËNAT</legend>
           <label for="emri">Emri: </label>
           <input type="text" name="emri" id="emri" required />
           <br /><br />
@@ -96,13 +95,34 @@
         </fieldset>
       </form>
     </main>
-    <footer>
-      <p>&copy;2025 OB Bank Kosova</p>
-      <address>
-        Gjilan, Kosovë <br />
-        Email: info@obbank.com | kujdesindajklientit@obbank.com <br />
-        Kontakti: +383(0) 10 100 100
-      </address>
+    <footer class="footer">
+      <div class="footer_flex">
+        <div class="footer_majt">
+          <img
+            class="footer_logo"
+            src="../img/bank_logo_finalja_transparent.png"
+          />
+          <p>Banka jote. Interesi më i mirë për ju.</p>
+        </div>
+        <div class="footer_kolonat">
+          <h4>Shiko</h4>
+          <a href="../HTML/Homepage.html#nav">Rreth nesh</a>
+          <a href="../HTML/Homepage.html#sherbimet">Shërbimet</a
+          ><a href="../HTML/Homepage.html#lajmet">Lajmet</a
+          ><a href="../HTML/Homepage.html#kalkulatoret">Kalkulatorët</a>
+        </div>
+        <div class="footer_kolonat">
+          <h4>Na kontakto</h4>
+          <a>info@obbank.com</a><a>Gjilan, Kosovë</a><a>+383 (0)10 100 100</a>
+        </div>
+        <div class="footer_kolonat">
+          <h4>Na ndiq</h4>
+          <a>Instagram</a><a>Facebook</a><a>X</a>
+        </div>
+      </div>
+      <div class="footer_fund">
+        <span>© OB Bank. Të gjitha të drejtat e rezervuara.</span>
+      </div>
     </footer>
   </body>
 </html>
