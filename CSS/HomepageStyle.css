@@ -123,7 +123,7 @@ main {
   font-style: normal;
 }
 .sherbimet {
-  padding: 10px 0 110px;
+  padding: 10px 0 0;
   border-top: 2px solid #f1f5f9;
   margin-top: 70px;
 }
@@ -193,6 +193,18 @@ main {
   width: 28px;
 }
 .lajmet {
+  padding: 10px 0 0;
+  border-top: 2px solid #f1f5f9;
+  margin-top: 70px;
+}
+.lajmet h2 {
+  margin: 14px 0 0;
+  font-size: 40px;
+  letter-spacing: -0.01em;
+  font-weight: 550;
+}
+.lajmet_flex {
+  margin-top: 30px;
   min-height: 470px;
   display: flex;
   overflow: hidden;
@@ -247,4 +259,197 @@ main {
 }
 .lajmet_permbajtja .buton_bardh {
   min-height: 46px;
+}
+.kalkulatorat {
+  padding: 10px 0 0;
+  border-top: 2px solid #f1f5f9;
+  margin-top: 70px;
+}
+.kalkulatorat h2 {
+  margin: 14px 0 0;
+  font-size: 40px;
+  letter-spacing: -0.01em;
+  font-weight: 550;
+}
+.kalkulatorat_flex {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 25px;
+  margin-bottom: 42px;
+  margin-top: 30px;
+}
+.kalkulator_karta {
+  min-width: 0;
+  flex: 1 1 0;
+  padding: 32px;
+  border: 1px solid #274c77;
+  border-radius: 12px;
+  background: #f6fbff;
+}
+
+.kalkulator_titull {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.kalkulator_ikona {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: solid 1px #274c77;
+  border-radius: 50%;
+  background: white;
+  color: #274c77;
+  font-size: 21px;
+}
+.kalkulator_karta h3 {
+  margin: 25px 0 10px;
+  font-size: 25px;
+  letter-spacing: -0.04em;
+}
+.kalkulator_fushat_kembimit {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+.kalkulator_fusha {
+  min-width: 0;
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.kalkulator_fusha > span {
+  color: #274c77;
+  font-size: 11px;
+  font-weight: 700;
+}
+.kalkulator_fusha input,
+.kalkulator_fusha select {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  padding: 0 12px;
+  border: 1px solid #274c77;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+  color: #274c77;
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+}
+
+.shigjeta {
+  padding-bottom: 14px;
+  color: #274c77;
+  font-weight: 700;
+}
+.rezultati_konvertimit {
+  margin-top: 22px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #274c77;
+}
+.rezultati_konvertimit span,
+.loan-summary span {
+  color: var(--muted);
+  font-size: 11px;
+}
+.rezultati_konvertimit strong {
+  color: #274c77;
+  font-size: 28px;
+  letter-spacing: -0.04em;
+}
+
+.kredi_fushat {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.kredi_rezultati {
+  margin-top: 22px;
+  padding: 17px 20px;
+  justify-content: space-evenly;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  border-radius: 7px;
+}
+.kredi_rezultati > div {
+  min-width: 90px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.kredi_rezultati strong {
+  color: #274c77;
+  font-family: inherit;
+  font-size: 20px;
+  letter-spacing: -0.04em;
+}
+.footer {
+  margin-top: 90px;
+  padding: 65px max(32px, calc((100% - 1180px) / 2)) 22px;
+  background: #f5f7f9;
+  max-width: 100%;
+  width: 100%;
+}
+.footer_flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 45px;
+  padding-bottom: 52px;
+}
+.footer_majt {
+  flex: 1 1 35%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.footer_logo {
+  display: block;
+  width: 250px;
+  margin-left: -44px;
+}
+.footer_majt p {
+  margin: 0;
+  color: #274c77;
+  font-size: 12px;
+}
+
+.footer_kolonat {
+  min-width: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 13px;
+}
+.footer_kolonat h4 {
+  margin: 0 0 5px;
+  font-size: 13px;
+}
+.footer_kolonat a {
+  color: #54595e;
+  font-size: 11px;
+}
+
+.footer_kolonat a:hover {
+  color: #274c77;
+}
+.footer_fund {
+  padding-top: 19px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #e0e5e9;
+  color: #8a949d;
+  font-size: 10px;
 }
