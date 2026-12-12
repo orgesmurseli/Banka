@@ -212,7 +212,7 @@ input[type="file"]::file-selector-button {
   cursor: pointer;
 }
 input[type="file"]::file-selector-button:hover {
-  background-color: #f6fbff;
+  background-color: #f1f5f9;
 }
 input::placeholder {
   color: #9aa8b1;
@@ -224,4 +224,41 @@ input:focus {
 }
 input:hover {
   background-color: white;
+}
+.buton_kycu {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px 20px;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background-color: #274c77;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+.buton_regjistrohu {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #274c77;
+  background-color: white;
+  border: 2px solid #274c77;
+  font-family: "Inter", sans-serif;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+}
+.buton_regjistrohu:hover {
+  background-color: #f1f5f9;
+}
+.buton_kycu:hover {
+  background-color: #1d3a5c;
 }

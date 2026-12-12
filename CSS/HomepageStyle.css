@@ -56,6 +56,12 @@ a {
   font-size: 13px;
   border: 2px solid #274c77;
 }
+.buton_bardh:hover {
+  background-color: #f1f5f9;
+}
+.buton:hover {
+  background-color: #1d3a5c;
+}
 nav {
   background-color: white;
   border-top: 1px solid #f1f5f9;
