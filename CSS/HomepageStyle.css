@@ -147,8 +147,8 @@ main {
 .sherbimet h2 {
   margin: 14px 0 0;
   font-size: 40px;
-  letter-spacing: -0.01em;
   font-weight: 550;
+  color: #274c77;
 }
 .sherbimet_kartat {
   min-height: 280px;
@@ -209,8 +209,8 @@ main {
 .lajmet h2 {
   margin: 14px 0 0;
   font-size: 40px;
-  letter-spacing: -0.01em;
   font-weight: 550;
+  color: #274c77;
 }
 .lajmet_flex {
   margin-top: 30px;
@@ -237,6 +237,8 @@ main {
   margin: 20px 0 15px;
   font-size: 50px;
   line-height: 1.05;
+  color: white;
+  letter-spacing: -0.01em;
 }
 .lajmet_lart {
   align-items: center;
@@ -277,8 +279,8 @@ main {
 .kalkulatorat h2 {
   margin: 14px 0 0;
   font-size: 40px;
-  letter-spacing: -0.01em;
   font-weight: 550;
+  color: #274c77;
 }
 .kalkulatorat_flex {
   display: flex;
