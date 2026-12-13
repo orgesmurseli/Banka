@@ -149,3 +149,53 @@ main {
   color: #8a949d;
   font-size: 10px;
 }
+.seksioni-perfitimeve {
+  padding: 10px 0 0;
+  margin-top: 10px;
+}
+.seksioni-perfitimeve h2 {
+  margin: 14px 0 0;
+  font-size: 40px;
+  letter-spacing: -0.01em;
+  font-weight: 550;
+  color: #274c77;
+}
+.kartat-perfitimeve {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 35px;
+  margin-bottom: 42px;
+  margin-top: 30px;
+}
+.karta {
+  min-height: 240px;
+  flex: 1 1 0;
+  padding: 24px 23px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: linear-gradient(#c6dff6 0%, #bdd5ea 50%, #b1cce1 100%);
+  border: 1px solid #edf0f3;
+  border-radius: 10px;
+}
+.karta_numri {
+  color: #274c77;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+.karta h3 {
+  color: black;
+  margin: 0 0 12px;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+.karta p {
+  margin: 0;
+  color: black;
+  font-size: 14px;
+  line-height: 1.75;
+}
