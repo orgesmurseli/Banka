@@ -164,11 +164,10 @@ main {
   border-radius: 10px;
 }
 .sherbimet_kartat h3 {
-  color: black;
+  color: #274c77;
   margin: 0 0 15px;
   font-size: 20px;
   line-height: 1.2;
-  letter-spacing: -0.03em;
 }
 .sherbimet_kartat p {
   max-width: 300px;

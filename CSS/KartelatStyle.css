@@ -187,7 +187,7 @@ main {
   margin-bottom: 14px;
 }
 .karta h3 {
-  color: black;
+  color: #274c77;
   margin: 0 0 12px;
   font-size: 20px;
   line-height: 1.2;
@@ -332,7 +332,7 @@ main {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  margin-top: 50px;
+  margin-top: 70px;
 }
 .kartela_preview_karta {
   width: 100%;
@@ -416,4 +416,53 @@ main {
 }
 .kartela_visa {
   width: 64px;
+}
+.kartela_preview_krye_pas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+.kartela_tipi_pas {
+  display: block;
+  font-size: 10px;
+  color: #bdd5ea;
+  text-align: right;
+  margin-top: -18px;
+}
+.kartela_drejtkendesh {
+  display: block;
+  height: 36px;
+  width: calc(100% + 50px);
+  margin: 0 -25px;
+  background: #000000;
+  border: none;
+}
+.kartela_qender_cvv {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: left;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.kartela_cvv_kutia {
+  background-color: white;
+  color: #000000;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px 5px;
+  margin-left: -10px;
+  width: 80%;
+  height: 30px;
+  text-align: right;
+  align-content: center;
+}
+.kartela_prone {
+  display: block;
+  font-size: 9px;
+  color: white;
+  margin-bottom: -8px;
+  margin-left: -10px;
 }
