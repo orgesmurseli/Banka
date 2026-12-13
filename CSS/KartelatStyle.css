@@ -466,3 +466,13 @@ main {
   margin-bottom: -8px;
   margin-left: -10px;
 }
+.kartela_data {
+  display: flex;
+  flex-direction: column;
+  font-size: 7px;
+  margin-left: 10px;
+}
+.kartela_data_nr {
+  font-size: 15px;
+  color: #bdd5ea;
+}
