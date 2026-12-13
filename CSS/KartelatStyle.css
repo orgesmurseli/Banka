@@ -199,3 +199,123 @@ main {
   font-size: 14px;
   line-height: 1.75;
 }
+.seksioni_aplikimit {
+  padding: 10px 0 0;
+  border-top: 2px solid #f1f5f9;
+  margin-top: 70px;
+}
+.seksioni_aplikimit h2 {
+  margin: 14px 0 8px;
+  font-size: 40px;
+  letter-spacing: -0.01em;
+  font-weight: 550;
+  color: #274c77;
+}
+.aplikimi_pershkrim {
+  color: #55656f;
+  margin: 0 0 28px;
+  font-size: 15px;
+}
+.aplikimi_flex {
+  display: flex;
+  align-items: flex-start;
+  gap: 36px;
+}
+.aplikimi_forma {
+  flex: 1 1 55%;
+  min-width: 0;
+}
+.aplikimi_forma fieldset {
+  background-color: white;
+  border: 1px solid #dce3ed;
+  border-top: 4px solid #274c77;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #e6e6e6;
+  padding: 32px;
+  margin: 0;
+}
+.aplikimi_forma legend {
+  padding: 7px 10px;
+  border: 2px solid #274c77;
+  border-radius: 3px;
+  color: #274c77;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  font-weight: 800;
+  background-color: white;
+}
+.forma_rresht {
+  display: flex;
+  gap: 16px;
+}
+.forma_grup {
+  flex: 1;
+  min-width: 0;
+}
+.aplikimi_forma label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 16px;
+  margin-bottom: 6px;
+  color: #274c77;
+}
+.aplikimi_forma input[type="text"],
+.aplikimi_forma input[type="number"],
+.aplikimi_forma select {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  font-family: "Inter", sans-serif;
+  color: #274c77;
+  background-color: #f1f5f9;
+  border: 2px solid #dce3ed;
+  border-radius: 8px;
+}
+.aplikimi_forma input::placeholder {
+  color: #9aa8b1;
+}
+.aplikimi_forma input:hover,
+.aplikimi_forma select:hover {
+  background-color: white;
+}
+.aplikimi_forma input:focus,
+.aplikimi_forma select:focus {
+  background-color: white;
+  border-color: #274c77;
+  outline: 1px solid #274c77;
+}
+.kushtet_rresht {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+.kushtet_rresht input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #274c77;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.kushtet_rresht label {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #55656f;
+  cursor: pointer;
+}
+.buton_apliko {
+  display: block;
+  width: 100%;
+  margin-top: 22px;
+  padding: 13px 20px;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background-color: #274c77;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

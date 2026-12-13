@@ -74,63 +74,124 @@
           </article>
         </div>
       </section>
-      <section>
-        <header>
-          <h2>Apliko për kartelë</h2>
-        </header>
-        <form action="">
-          <fieldset>
-            <label for="llojikarteles">Zgjidhni llojin e kartelës:</label>
-            <select name="llojikarteles" id="llojikarteles">
-              <option value="" selected disabled>Lloji kartelës</option>
-              <option value="kreditkartele">Kredit Kartelë</option>
-              <option value="debitkartele">Debit Kartelë</option>
-            </select>
-            <br /><br />
-            <label for="emri">Emri: </label>
-            <input type="text" name="emri" id="emri" required />
-            <label for="mbiemri">Mbiemri: </label>
-            <input type="text" name="mbiemri" id="mbiemri" required />
-            <br /><br />
-            <label for="limitimujor">Limiti mujor: </label>
-            <input type="number" name="limitimujor" id="limitimujor" required />
-            <br /><br />
-            <label for="adresa">Adresa e faturimit: </label>
-            <input type="text" name="adresa" id="adresa" required />
-            <br /><br />
-            <label for="dega">Dega ku dëshironi të merrni kartelën:</label>
-            <select name="dega" id="dega" required>
-              <option value="" selected disabled>Dega:</option>
-              <option value="degagjilan">Dega Gjilan</option>
-              <option value="degaprishtine">Dega Prishtinë</option>
-              <option value="degaprizren">Dega Prizren</option>
-              <option value="degaferizaj">Dega Ferizaj</option>
-              <option value="degapeje">Dega Pejë</option>
-              <option value="degagjakove">Dega Gjakovë</option>
-              <option value="degamitrovice">Dega Mitrovicë</option>
-            </select>
-            <br /><br />
-            <label for="punesim">A jeni te punesuar: </label>
-            <select name="punesim" id="punesim" required>
-              <option value="" selected disabled></option>
-              <option value="po">Po</option>
-              <option value="jo">Jo</option>
-              <option value="student">Jo (student)</option>
-            </select>
-            <br /><br />
-            <input
-              type="checkbox"
-              name="termsofservice"
-              id="termsofservice"
-              required
-            />
-            <label for="termsofservice"
-              >Me këtë aplikim pranoj të gjitha kushtet e shërbimit.</label
-            >
-            <br /><br />
-            <input type="submit" name="apliko" id="apliko" value="Apliko" />
-          </fieldset>
-        </form>
+      <section class="seksioni_aplikimit">
+        <h2>Apliko për kartelë</h2>
+        <p class="aplikimi_pershkrim">
+          Plotësoni të dhënat për aplikim dhe shihni pamjen paraprake dhe
+          dizajnin e kartelës suaj.
+        </p>
+        <div class="aplikimi_flex">
+          <form class="aplikimi_forma" action="">
+            <fieldset>
+              <legend>TË DHËNAT PËR APLIKIM</legend>
+              <label for="llojikarteles">Zgjidhni llojin e kartelës:</label>
+              <select name="llojikarteles" id="llojikarteles" required>
+                <option value="kreditkartele" selected>Kredit Kartelë</option>
+                <option value="debitkartele">Debit Kartelë</option>
+              </select>
+              <label for="stili_karteles">Zgjidhni stilin e kartelës:</label>
+              <select name="stili_karteles" id="stili_karteles" required>
+                <option value="kartele_kalter" selected>
+                  OB Bank - Kaltër
+                </option>
+                <option value="kartele_bardh">OB Bank - Bardhë</option>
+                <option value="kartele_ubt">UBT - Student/Staff</option>
+              </select>
+              <div class="forma_rresht">
+                <div class="forma_grup">
+                  <label for="emri">Emri: </label>
+                  <input
+                    type="text"
+                    name="emri"
+                    id="emri"
+                    placeholder="Shkruani emrin"
+                    required
+                  />
+                </div>
+                <div class="forma_grup">
+                  <label for="mbiemri">Mbiemri: </label>
+                  <input
+                    type="text"
+                    name="mbiemri"
+                    id="mbiemri"
+                    placeholder="Shkruani mbiemrin"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="forma_rresht">
+                <div class="forma_grup">
+                  <label for="limitimujor">Limiti mujor (€): </label>
+                  <input
+                    type="number"
+                    name="limitimujor"
+                    id="limitimujor"
+                    min="0"
+                    step="50"
+                    placeholder="1000"
+                    required
+                  />
+                </div>
+                <div class="forma_grup">
+                  <label for="punesim">A jeni të punësuar: </label>
+                  <select name="punesim" id="punesim" required>
+                    <option value="" selected disabled>
+                      Zgjidhni opsionin
+                    </option>
+                    <option value="po">Po</option>
+                    <option value="jo">Jo</option>
+                    <option value="student">Jo (student)</option>
+                  </select>
+                </div>
+              </div>
+
+              <label for="adresa">Adresa e faturimit: </label>
+              <input
+                type="text"
+                name="adresa"
+                id="adresa"
+                placeholder="Rr. Filan Fisteku, Nr. XX, Gjilan"
+                required
+              />
+
+              <label for="dega">Dega ku dëshironi të merrni kartelën:</label>
+              <select name="dega" id="dega" required>
+                <option value="" selected disabled>Dega:</option>
+                <option value="degagjilan">Dega Gjilan</option>
+                <option value="degaprishtine">Dega Prishtinë</option>
+                <option value="degaprizren">Dega Prizren</option>
+                <option value="degaferizaj">Dega Ferizaj</option>
+                <option value="degapeje">Dega Pejë</option>
+                <option value="degagjakove">Dega Gjakovë</option>
+                <option value="degamitrovice">Dega Mitrovicë</option>
+              </select>
+
+              <div class="kushtet_rresht">
+                <input
+                  type="checkbox"
+                  name="kushtetsherbimit"
+                  id="kushtetsherbimit"
+                  required
+                />
+                <label for="kushtetsherbimit"
+                  >Me këtë aplikim pranoj të gjitha
+                  <b>kushtet e shërbimit.</b></label
+                >
+              </div>
+
+              <button
+                type="submit"
+                name="apliko"
+                id="apliko"
+                class="buton_apliko"
+              >
+                Apliko
+              </button>
+            </fieldset>
+          </form>
+          <aside></aside>
+        </div>
       </section>
     </main>
     <footer class="footer">
