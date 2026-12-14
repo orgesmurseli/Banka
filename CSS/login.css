@@ -7,7 +7,7 @@ body {
     font-size: 16px;
     line-height: 1.6;
     color: #274c77;
-    background-color: #F1F5F9;
+    background-color: white;
 
     display: flex;
     flex-direction: column;
@@ -49,6 +49,7 @@ main {
     max-width: 480px;
     margin: 0 auto;
     padding: 32px 16px;
+    background-color: white;
 }
 
 h2 {
@@ -104,6 +105,7 @@ input:focus {
     outline: 3px solid #BCD4EA;
 }
 
+
 h5 {
     font-size: 14px;
     font-weight: 600;
@@ -118,7 +120,7 @@ h5:hover {
 }
 
 .button_kycu {
-    display: block;
+    display: inline-block;
     width: 100%;
     padding: 12px 20px;
     font-size: 16px;
@@ -172,16 +174,65 @@ aside p {
     color: #55656F;
 }
 
-footer {
-    background-color: #274c77;
-    color: #CFE7EA;
-    text-align: center;
-    font-size: 14px;
-    padding: 24px 16px;
+.footer {
+  margin-top: 90px;
+  padding: 65px max(32px, calc((100% - 1180px) / 2)) 22px;
+  background: #f5f7f9;
+  border-bottom: 1px solid #DCE3ED;
+  max-width: 100%;
+  width: 100%;
+}
+.footer_flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 45px;
+  padding-bottom: 52px;
+}
+.footer_majt {
+  flex: 1 1 35%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.footer_logo {
+  display: block;
+  width: 250px;
+  margin-left: -44px;
+}
+.footer_majt p {
+  margin: 0;
+  color: #274c77;
+  font-size: 12px;
 }
 
-footer p {
-    margin-bottom: 8px;
+.footer_kolonat {
+  min-width: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 13px;
+}
+.footer_kolonat h4 {
+  margin: 0 0 5px;
+  font-size: 13px;
+}
+.footer_kolonat a {
+  color: #54595e;
+  font-size: 11px;
+}
+
+.footer_kolonat a:hover {
+  color: #274c77;
+}
+.footer_fund {
+  padding-top: 19px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #e0e5e9;
+  color: #8a949d;
+  font-size: 10px;
 }
 
 address {
