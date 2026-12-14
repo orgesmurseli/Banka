@@ -5,71 +5,149 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Llogaria</title>
     <link rel="stylesheet" href="../CSS/llogaria.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <div>
-            <div>
-                <img src="../img/bank_logo_blue_metalic.png" width="225px">
-            </div>
+    <header class="header_bar">
+      <div class="header_flex">
+        <a class="logo_flex" href="Homepage.html">
+          <img src="../img/bank_logo_finalja_transparent.png"  alt="" class="logo"/>
+        </a>
+        <div class="header_infot">
+          <p>Kontakti: +383(0)10 100 100</p>
         </div>
+      </div>
     </header>
 
-    <h2>Mirë se vini, Filan Fisteku</h2>
-    <p class="hyrja_fundit">Hyrja e fundit: sot, 09:41</p>
+    <nav id="nav">
+      <div class="navigacioni_flex">
+        <a class="navigacion_opsion" href="../HTML/Homepage.html">Ballina</a>
+        <a class="navigacion_opsion" href="../HTML/llogaria.html">Llogaria</a>
+        <a class="navigacion_opsion" href="../HTML/KartelatBankes.html">Aplikimi për kartelë</a>
+        <a class="navigacion_opsion" href="../HTML/settings.html">Konfigurimet</a>
+      </div>
+    </nav>
 
-    <section class="kartela">
-        <div class="kartela_permbajtja">
-            <article class="bilanci">
-                <h4>Balanci aktual</h4>
-                <h1>€12,370.32</h1>
-                <h4>Numri i Kartelës</h4>
-                <h4>**** **** **** 1783</h4><br>
-            </article>
+    <main>
+        <h2>Mirë se vini, Filan Fisteku</h2>
+        <p class="hyrja_fundit">Hyrja e fundit: sot, 09:41</p>
+
+        <section class="kartela">
+            <div class="kartela_permbajtja">
+                <article class="bilanci">
+                    <div class="kartela_krye">
+                        <span class="kartela_logo"><img src="../img/bank_logo_bardh.png" alt="" class="kartela_logo"></span>
+                        <span class="kartela_tipi">CREDIT</span>
+                    </div>
+                    <div class="kartela_cipi"></div>
+                    <div class="bilanci_kryesore">
+                        <h4>Balanci aktual</h4>
+                        <h1>€12,370.32</h1>
+                    </div>
+                    <div class="kartela_numri_vizual">**** **** **** 1783</div>
+                    <div class="kartela_detajet_poshte">
+                        <div>
+                            <span class="kartela_mbajtesi">Mbajtësi</span>
+                            <strong class="kartela_emri">EMRI MBIEMRI</strong>
+                        </div>
+                        <div class="kartela_djathtas">
+                            <span class="kartela_visa"><img src="../img/Visa_bardh.png" alt="" class="kartela_visa"></span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="serviset">
+            <div class="serviset_permbajtja">
+                <article class="transferet"><p>Transferet</p></article>
+                <article class="pagesat"><p>Pagesat</p></article>
+                <article class="kursimet"><p>Kursimet</p></article>
+                <article class="aplikimi"><p>Kërko kartelë</p></article>
+            </div>
+        </section>
+
+        <section class="shpenzimet">
+            <div class="shpenzimet_mujore">
+                <article class="statistika">
+                    <div class="te_ardhurat">
+                        <p>Të ardhurat</p>
+                        <h3>€1,850.00</h3>
+                    </div>
+                    <div class="shpenzimet_totale">
+                        <p>Shpenzimet</p>
+                        <h3>€132.50</h3>
+                    </div>
+                    <label for="periudha">Periudha:</label>
+                    <select name="periudha" class="periudha">
+                        <option value="ketmuaj" selected>Këtë muaj</option>
+                        <option value="muajikaluar">Muajin e kaluar</option>
+                        <option value="ketvit">Këtë vit</option>
+                    </select>
+                </article>
+            </div>
+        </section>
+
+        <section class="transaksionet">
+            <h3>Transaksionet e fundit</h3>
+            <div class="transaksionet_lista">
+                <article class="transaksion_rresht">
+                    <div>
+                        <p class="transaksion_titull">Abonim interneti</p>
+                        <span class="transaksion_data">12 Dhjetor 2026</span>
+                    </div>
+                    <strong class="transaksion_shuma">-€20.00</strong>
+                </article>
+                <article class="transaksion_rresht">
+                    <div>
+                        <p class="transaksion_titull">Fatura e energjisë</p>
+                        <span class="transaksion_data">10 Dhjetor 2026</span>
+                    </div>
+                    <strong class="transaksion_shuma">-€48.00</strong>
+                </article>
+                <article class="transaksion_rresht">
+                    <div>
+                        <p class="transaksion_titull">Market - Blerje ushqimore</p>
+                        <span class="transaksion_data">05 Dhjetor 2026</span>
+                    </div>
+                    <strong class="transaksion_shuma">-€64.50</strong>
+                </article>
+                <article class="transaksion_rresht">
+                    <div>
+                        <p class="transaksion_titull">Paga mujore</p>
+                        <span class="transaksion_data">01 Dhjetor 2026</span>
+                    </div>
+                    <strong class="transaksion_shuma_plus">+€1,850.00</strong>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer_flex">
+        <div class="footer_majt">
+          <img src= "../img/bank_logo_finalja_transparent.png" class="footer_logo"/>
+          <p>Banka jote. Interesi më i mirë për ju.</p>
         </div>
-    </section>
-    <section class="serviset">
-        <div class="serviset_permbajtja">
-            <article class="transferet">
-              <p>Transferet</p>
-            </article>
-            <article class="pagesat">
-                <p>Pagesat</p>
-            </article>
-            <article class="kursimet">
-                <p>Kursimet</p>
-            </article>
-            <article class="aplikimi">
-                <p>Kërko kartelë</p>
-            </article>
+        <div class="footer_kolonat">
+          <h4>Shiko</h4>
+          <a href="../HTML/Homepage.html#nav">Rreth nesh</a>
+          <a href="../HTML/Homepage.html#sherbimet">Shërbimet</a
+          ><a href="../HTML/Homepage.html#lajmet">Lajmet</a
+          ><a href="../HTML/Homepage.html#kalkulatoret">Kalkulatorët</a>
         </div>
-    </section>
-
-    <section class="shpenzimet">
-        <div class="shpenzimet_mujore">
-            <article class="statistika">
-
-                <div class="te_ardhurat">
-                <p>Të ardhurat</p>
-                <h3>€3,250.00</h3>
-                </div>
-
-                <div class="shpenzimet_totale">
-                    <p>Shpenzimet</p>
-                    <h3>€1,405.00</h3>
-                </div>
-
-                <label for="periudha">Periudha:</label>
-                <select name="periudha" class="periudha">
-                    <option value="ketmuaj" selected>Këtë muaj</option>
-                    <option value="muajikaluar">Muajin e kaluar</option>
-                    <option value="ketvit">Këtë vit</option>
-                </select>
-
-            </article>
+        <div class="footer_kolonat">
+          <h4>Na kontakto</h4>
+          <a>info@obbank.com</a><a>Gjilan, Kosovë</a><a>+383 (0)10 100 100</a>
         </div>
-    </section>
-
-
+        <div class="footer_kolonat">
+          <h4>Na ndiq</h4>
+          <a>Instagram</a><a>Facebook</a><a>X</a>
+        </div>
+      </div>
+      <div class="footer_fund">
+        <span>© OB Bank. Të gjitha të drejtat e rezervuara.</span>
+      </div>
+    </footer>
 </body>
 </html>
