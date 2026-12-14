@@ -13,6 +13,11 @@ body {
     flex-direction: column;
     min-height: 100vh;
 }
+.header_bar {
+  width: 100%;
+  border-bottom: 1px solid #DCE3ED;
+  border-bottom: 1px solid #DCE3ED;
+}
 
 .header_flex {
   display: flex;
@@ -20,11 +25,8 @@ body {
   align-items: center;
   min-height: 100px;
   max-width: 1300px;
-  width: 100%;
+  width: 90%;
   margin: 0 auto;
-  background-color: white;
-  padding: 10px 32px;
-  border-bottom: 1px solid #DCE3ED;
 }
 .logo_flex {
   display: flex;
@@ -66,7 +68,7 @@ main > p {
 fieldset {
     background-color: white;
     border: 1px solid #DCE3ED;
-    border-top: 4px solid #B9D3E8;
+    border-top: 4px solid #274c77;
     border-radius: 12px;
     box-shadow: 0 4px 12px #E6E6E6;
     padding: 32px;
@@ -102,10 +104,15 @@ input::placeholder {
 input:focus {
     background-color: white;
     border-color: #274c77;
-    outline: 3px solid #BCD4EA;
+    outline: 3px solid #274c77;
 }
 
-
+input:hover {
+  background-color: white;
+}
+input[type="file"]::file-selector-button:hover {
+  background-color: #f1f5f9;
+}
 h5 {
     font-size: 14px;
     font-weight: 600;
@@ -148,7 +155,7 @@ h5:hover {
 }
 
 .button_regjistrohu:hover {
-    background-color: #B9D3E8;
+    background-color: #f1f5f9;
 }
 
 button:active {
