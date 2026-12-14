@@ -11,6 +11,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../CSS/RegisterStyle.css" />
+    <script src="../JS/RegisterScript.js" defer></script>
   </head>
   <body>
     <header>
@@ -93,28 +94,43 @@
             placeholder="shembull@gmail.com"
             required
           />
-          <div class="forma_rresht">
-            <div class="forma_grup">
-              <label for="fjalekalimi">Fjalëkalimi: </label>
-              <input
-                type="password"
-                name="fjalekalimi"
-                id="fjalekalimi"
-                min="8"
-                required
-              />
-            </div>
-
-            <div class="forma_grup">
-              <label for="fjalekalimi">Konfirmoni fjalëkalimin: </label>
-              <input
-                type="password"
-                name="konfirmFjalekalimi"
-                id="konfirmFjalekalimi"
-                min="8"
-                required
-              />
-            </div>
+          <label for="fjalekalimi">Fjalëkalimi: </label>
+          <div class="fjalekalimi_flex">
+            <input
+              type="password"
+              name="fjalekalimi"
+              id="fjalekalimi"
+              min="8"
+              required
+              placeholder="••••••••••"
+            />
+            <button
+              type="button"
+              class="buton_shfaq_fjalekalimin"
+              id="shfaqFjalekalimin"
+              aria-pressed="false"
+            >
+              Shfaq
+            </button>
+          </div>
+          <label for="fjalekalimi">Konfirmoni fjalëkalimin: </label>
+          <div class="fjalekalimi_flex">
+            <input
+              type="password"
+              name="konfirmFjalekalimi"
+              id="konfirmFjalekalimi"
+              min="8"
+              required
+              placeholder="••••••••••"
+            />
+            <button
+              type="button"
+              class="buton_shfaq_fjalekalimin"
+              id="shfaqFjalekaliminKonfirmuar"
+              aria-pressed="false"
+            >
+              Shfaq
+            </button>
           </div>
           <label for="skedar">Ngarkoni letërnjoftimin: </label>
           <input type="file" name="skedar" id="skedar" required />
